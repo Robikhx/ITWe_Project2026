@@ -1,0 +1,71 @@
+header{
+    display: inline;
+    position: fixed;
+    width: 99%;
+    background-color: rgb(148, 219, 215);
+    z-index: 2;
+    vertical-align: middle;
+    overflow: hidden;
+}
+
+header img{
+    float: left;
+    width: 4em;
+    height: auto;
+    margin-left: 1em;
+}
+
+header ul{
+    display: flex;
+    justify-content: space-around;
+    list-style: none;
+}
+
+header nav li{
+    margin-top: 0.8em;
+    padding: 1em;
+    border: 2px solid black;
+    border-radius: 20%;
+}
+
+header nav li:hover{
+    background-color: rgb(249, 20, 135);
+}
+
+.hero{
+    position: relative;
+    min-height: 60vh;
+    top: 20vh;
+    background-image: linear-gradient(to bottom, rgba(0, 0, 0, 0.2), rgba(0, 0, 0, 0.8)), 
+                      url('../images/caracal_national_theatre.jpg');
+    background-size: cover;
+    background-position: center;
+}
+
+.hero .badge{
+    position: absolute;
+    top: 20px;
+    right: 20px;
+    z-index: 1;
+}
+
+.hero h1{
+    position: center;
+    text-shadow: gold 1px 0 6px;
+}
+
+.quick-facts{
+    position:relative;
+    margin-top: 8em;
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    flex-basis: 200px;
+    flex-grow: 1;
+    justify-content: space-around;
+    background-color: darkgrey;
+}
+
+.quick-facts p{
+    margin: 1em 2em;
+}
