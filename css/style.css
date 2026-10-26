@@ -69,3 +69,37 @@ header nav li:hover{
 .quick-facts p{
     margin: 1em 2em;
 }
+
+.portal-grid{
+    margin: 2em 5em;
+    display: grid;
+    grid-template-areas: 
+        "wondersArticle historyArticle"
+        "cultureArticle transitArticle"
+        "factsArticle quizArticle";
+    gap: 1.5rem;
+}
+
+.portal-grid article{
+    border: 2px solid black;
+    overflow: hidden;
+}
+.portal-grid h3{
+    text-align: center;
+}
+
+.portal-grid h3:hover{
+    text-decoration: underline;
+}
+
+.portal-grid img{
+    width: 10em;
+    padding: 1em;
+    float: left;
+}
+
+.portal-grid p{
+    margin: 1em;
+    text-align: justify;
+}
+
