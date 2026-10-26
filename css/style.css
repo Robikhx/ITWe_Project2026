@@ -1,77 +1,141 @@
-header{
-    display: inline;
+/* 1. Global Box-Sizing & Reset */
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+:root {
+    --header-bg-color: rgb(228, 239, 75);
+    --footer-bg-color: rgb(177, 178, 160);
+    --brand-accent: rgb(249, 20, 135);
+    --card-accent1: rgb(208, 27, 27);
+    --card-accent2: rgb(202, 207, 60);
+    --card-accent3: rgb(146, 247, 149);
+    --card-accent4: rgb(250, 118, 151);
+    --card-accent5: rgb(213, 129, 173);
+    --card-accent6: rgb(149, 239, 234);
+}
+
+body {
+    font-family: Arial, sans-serif;
+    padding-top: 75px; /* offset for body */
+}
+
+/* header */
+header {
     position: fixed;
-    width: 99%;
-    background-color: rgb(148, 219, 215);
-    z-index: 2;
-    vertical-align: middle;
-    overflow: hidden;
+    top: 0;
+    left: 0;
+    width: 100%;
+    z-index: 100;
+    background-color: var(--header-bg-color);
+    box-shadow: 0 2px 5px rgb(10, 10,10 )
 }
 
-header img{
-    float: left;
-    width: 4em;
-    height: auto;
-    margin-left: 1em;
-}
-
-header ul{
+.header-inner {
     display: flex;
-    justify-content: space-around;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0.5rem 2rem;
+    max-width: 1400px;
+    margin: 0 auto;
+}
+
+.header-inner img {
+    height: 48px;
+    width: auto;
+    display: block;
+}
+
+header nav ul {
+    display: flex;
     list-style: none;
+    gap: 0.5rem;
 }
 
-header nav li{
-    margin-top: 0.8em;
-    padding: 1em;
+header nav li a {
+    display: inline-block;
+    padding: 0.5rem 1rem;
     border: 2px solid black;
-    border-radius: 20%;
+    border-radius: 20px;
+    text-decoration: none;
+    color: black;
+    font-weight: bold;
+    transition: background-color 1s ease;
 }
 
-header nav li:hover{
-    background-color: rgb(249, 20, 135);
+header nav li a:hover {
+    background-color: var(--brand-accent);
+    color: white;
 }
 
-.hero{
+/* Hero */
+.hero {
     position: relative;
-    min-height: 60vh;
-    top: 20vh;
-    background-image: linear-gradient(to bottom, rgba(0, 0, 0, 0.2), rgba(0, 0, 0, 0.8)), 
-                      url('../images/caracal_national_theatre.jpg');
+    min-height: 50vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    color: white;
+    background-image: linear-gradient(to bottom, rgba(0, 0, 0, 0.4), rgba(0, 0, 0, 0.7)), 
+                      url('/images/caracal_national_theatre.jpg');
     background-size: cover;
     background-position: center;
 }
 
-.hero .badge{
+.hero .badge {
     position: absolute;
     top: 20px;
     right: 20px;
     z-index: 1;
+    background-color: gold;
+    color: black;
+    font-weight: bold;
+    padding: 0.3rem 1rem;
+    border-radius: 4px;
 }
 
-.hero h1{
-    position: center;
-    text-shadow: gold 1px 0 6px;
+.hero h1 {
+    font-size: 3rem;
+    letter-spacing: 2px;
+    text-shadow: 2px 2px 8px black;
 }
 
-.quick-facts{
-    position:relative;
-    margin-top: 8em;
+.hero .hero-subtitle {
+    font-size: 1.2rem;
+    margin-top: 0.5rem;
+    text-shadow: 1px 1px 4px black;
+}
+
+/* Quick Facts */
+.quick-facts {
     display: flex;
     flex-direction: row;
     flex-wrap: wrap;
-    flex-basis: 200px;
-    flex-grow: 1;
     justify-content: space-around;
-    background-color: darkgrey;
+    background-color: #555;
+    color: white;
+    padding: 1rem 0;
+    align-items: center;
 }
 
-.quick-facts p{
-    margin: 1em 2em;
+.quick-facts p {
+    flex-basis: 220px;
+    flex-grow: 1;
+    margin: 0.5rem 1rem;
+    padding: 0.5rem;
+    text-align: center;
+    border-left: 2px solid gold;
 }
 
-.portal-grid{
-    margin: 2em 5em;
+/* Portal Grid */
+.portal-grid {
+    max-width: 1200px;
+    margin: 3rem auto;
+    padding: 0 1rem;
     display: grid;
     grid-template-areas: 
         "wondersArticle historyArticle"
@@ -80,26 +144,80 @@ header nav li:hover{
     gap: 1.5rem;
 }
 
-.portal-grid article{
-    border: 2px solid black;
-    overflow: hidden;
+
+.portal-grid article {
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.08);
+    overflow: hidden; 
+    background: #fff;
 }
-.portal-grid h3{
+
+.portal-grid h3 {
     text-align: center;
+    padding: 0.75rem;
+    background-color: #f4f4f4;
+    border-bottom: 1px solid #ddd;
+    transition: background-color 3s ease;
 }
 
-.portal-grid h3:hover{
-    text-decoration: underline;
+.portal-grid h3:hover {
+    text-decoration:wavy underline;
+    cursor: pointer;
+}
+/* nth child article */
+.portal-grid article:nth-child(1) h3:hover {
+    background-color: var(--card-accent1);
+}
+.portal-grid article:nth-child(2) h3:hover {
+    background-color: var(--card-accent2);
+}
+.portal-grid article:nth-child(3) h3:hover {
+    background-color: var(--card-accent3);
+}
+.portal-grid article:nth-child(4) h3:hover {
+    background-color: var(--card-accent4);
+}
+.portal-grid article:nth-child(5) h3:hover {
+    background-color: var(--card-accent5);
+}
+.portal-grid article:nth-child(6) h3:hover {
+    background-color: var(--card-accent6);
 }
 
-.portal-grid img{
-    width: 10em;
-    padding: 1em;
+.portal-grid img {
+    width: 140px;
+    height: auto;
+    padding: 0.75rem;
     float: left;
 }
 
-.portal-grid p{
-    margin: 1em;
+.portal-grid p {
+    padding: 0.75rem;
     text-align: justify;
+    line-height: 1.5;
 }
 
+/* Footer */
+footer {
+    padding: 1.5rem 2rem;
+    background-color: var(--footer-bg-color);
+}
+
+footer nav ul {
+    list-style: none;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 1rem;
+}
+
+footer a {
+    color: black;
+    font-weight: bold;
+}
+
+.copyright::before {
+    content: "\00a9 ";
+}
