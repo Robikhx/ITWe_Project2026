@@ -1,4 +1,3 @@
-/* 1. Global Box-Sizing & Reset */
 * {
     box-sizing: border-box;
     margin: 0;
@@ -6,8 +5,10 @@
 }
 
 :root {
-    --header-bg-color: rgb(228, 239, 75);
-    --footer-bg-color: rgb(177, 178, 160);
+    --header-bg-color: rgb(30, 236, 255);
+    --footer-bg-color: rgb(160, 178, 175);
+    --general-accent-color1: rgb(37, 142, 247);
+    --general-accent-color2: rgb(189, 221, 253);
     --brand-accent: rgb(249, 20, 135);
     --card-accent1: rgb(208, 27, 27);
     --card-accent2: rgb(202, 207, 60);
@@ -63,139 +64,12 @@ header nav li a {
     color: black;
     font-weight: bold;
     transition: background-color 1s ease;
+    background-color: white;
 }
 
 header nav li a:hover {
     background-color: var(--brand-accent);
     color: white;
-}
-
-/* Hero */
-.hero {
-    position: relative;
-    min-height: 50vh;
-    display: flex;
-    flex-direction: column;
-    justify-content: center;
-    align-items: center;
-    text-align: center;
-    color: white;
-    background-image: linear-gradient(to bottom, rgba(0, 0, 0, 0.4), rgba(0, 0, 0, 0.7)), 
-                      url('/images/caracal_national_theatre.jpg');
-    background-size: cover;
-    background-position: center;
-}
-
-.hero .badge {
-    position: absolute;
-    top: 20px;
-    right: 20px;
-    z-index: 1;
-    background-color: gold;
-    color: black;
-    font-weight: bold;
-    padding: 0.3rem 1rem;
-    border-radius: 4px;
-}
-
-.hero h1 {
-    font-size: 3rem;
-    letter-spacing: 2px;
-    text-shadow: 2px 2px 8px black;
-}
-
-.hero .hero-subtitle {
-    font-size: 1.2rem;
-    margin-top: 0.5rem;
-    text-shadow: 1px 1px 4px black;
-}
-
-/* Quick Facts */
-.quick-facts {
-    display: flex;
-    flex-direction: row;
-    flex-wrap: wrap;
-    justify-content: space-around;
-    background-color: #555;
-    color: white;
-    padding: 1rem 0;
-    align-items: center;
-}
-
-.quick-facts p {
-    flex-basis: 220px;
-    flex-grow: 1;
-    margin: 0.5rem 1rem;
-    padding: 0.5rem;
-    text-align: center;
-    border-left: 2px solid gold;
-}
-
-/* Portal Grid */
-.portal-grid {
-    max-width: 1200px;
-    margin: 3rem auto;
-    padding: 0 1rem;
-    display: grid;
-    grid-template-areas: 
-        "wondersArticle historyArticle"
-        "cultureArticle transitArticle"
-        "factsArticle quizArticle";
-    gap: 1.5rem;
-}
-
-
-.portal-grid article {
-    border: 1px solid #ccc;
-    border-radius: 6px;
-    box-shadow: 0 2px 4px rgba(0,0,0,0.08);
-    overflow: hidden; 
-    background: #fff;
-}
-
-.portal-grid h3 {
-    text-align: center;
-    padding: 0.75rem;
-    background-color: #f4f4f4;
-    border-bottom: 1px solid #ddd;
-    transition: background-color 3s ease;
-}
-
-.portal-grid h3:hover {
-    text-decoration:wavy underline;
-    cursor: pointer;
-}
-/* nth child article */
-.portal-grid article:nth-child(1) h3:hover {
-    background-color: var(--card-accent1);
-}
-.portal-grid article:nth-child(2) h3:hover {
-    background-color: var(--card-accent2);
-}
-.portal-grid article:nth-child(3) h3:hover {
-    background-color: var(--card-accent3);
-}
-.portal-grid article:nth-child(4) h3:hover {
-    background-color: var(--card-accent4);
-}
-.portal-grid article:nth-child(5) h3:hover {
-    background-color: var(--card-accent5);
-}
-.portal-grid article:nth-child(6) h3:hover {
-    background-color: var(--card-accent6);
-}
-
-.portal-grid img {
-    width: 140px;
-    height: auto;
-    padding: 0.75rem;
-    float: left;
-}
-
-.portal-grid p {
-    padding: 0.75rem;
-    text-align: justify;
-    line-height: 1.5;
 }
 
 /* Footer */
