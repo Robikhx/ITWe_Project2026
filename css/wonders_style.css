@@ -1,28 +1,9 @@
 /* Wonders page style */
 
-:root {
-    --header-bg-color: rgb(30, 236, 255);
-    --footer-bg-color: rgb(160, 178, 175);
-    --general-accent-color1: rgb(37, 142, 247);
-    --general-accent-color2: rgb(189, 221, 253);
-}
-
-.page-intro{
-    margin-top: 10px;
-    padding: 1em 5em;
-}
-
-.page-intro h1{
-    text-align: center;
-    margin-bottom: 12px;
-    font-weight: bold;
-    text-shadow: 1px 1px 10px var(--general-accent-color2);
-}
-
 .page-intro p{
+    margin-top: 1em;
     text-align: center;
     font-size: medium;
-
 }
 
 /* Wonders Container & Cards */
@@ -211,4 +192,8 @@
 
 .wonders-card.eighth-wonder details summary {
     color: #9c4100;
+}
+
+mark{
+    background-color: var(--brand-accent);
 }

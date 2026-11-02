@@ -4,27 +4,128 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0 ">
     <title>Facts</title>
-    <link rel="stylesheet" href="/css/style.css">
+    <link rel="stylesheet" href="../css/style.css">
+    <link rel="stylesheet" href="../css/facts_style.css">
 </head>
 <body>
     <header>
         <div class="header-inner">
             <a href="index.html" class="logo">
-                <img src="images/caracal_logo.png" alt="Caracal Logo">
+                <img src="../images/caracal_logo.png" alt="Caracal Logo">
             </a>
-            <nav>
+            <nav aria-label="header-nav">
                 <ul>
                     <li><a href="index.html">Home</a></li>
                     <li><a href="wonders.html">Wonders</a></li>
                     <li><a href="history.html">History</a></li>
                     <li><a href="culture.html">Culture</a></li>
                     <li><a href="transit.html">Transit</a></li>
-                    <li><a href="facts.html">Facts</a></li>
+                    <li><a href="facts.html" class="active">Facts</a></li>
                     <li><a href="quiz.html">Quiz</a></li>
                 </ul>
             </nav>
         </div>
     </header>
 
+    <main class="facts-container">
+        <div class="page-intro">
+            <h1>Caracal by the Numbers: Facts &amp; Demographics</h1>
+            <h3>Statistical records, climate data &amp; civic metrics</h3>
+        </div>
+
+        <section class="data-section">
+            <table>
+                <caption>Population Distribution between 1900 and 2000</caption>
+                <thead>
+                    <tr>
+                        <th scope="col">Category</th>
+                        <th scope="col" colspan="2">Gender Distribution</th>
+                        <th scope="col" rowspan="2">Total population</th>
+                    </tr>
+                    <tr>
+                        <th scope="col">Census Year</th>
+                        <th scope="col">Male</th>
+                        <th scope="col">Female</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>1992 Census</td>
+                        <td>19,210</td>
+                        <td>19,920</td>
+                        <td>39,130</td>
+                    </tr>
+                    <tr>
+                        <td>1992 Census</td>
+                        <td>19,210</td>
+                        <td>19,920</td>
+                        <td>39,130</td>
+                    </tr>
+                    <tr>
+                        <td>1992 Census</td>
+                        <td>19,210</td>
+                        <td>19,920</td>
+                        <td>39,130</td>
+                    </tr>
+                    <tr>
+                        <td>1992 Census</td>
+                        <td>19,210</td>
+                        <td>19,920</td>
+                        <td>39,130</td>
+                    </tr>
+                    <tr>
+                        <td>1992 Census</td>
+                        <td>19,210</td>
+                        <td>19,920</td>
+                        <td>39,130</td>
+                    </tr>
+                </tbody>
+                <tfoot>
+                    <tr>
+                        <td>Summary</td>
+                        <td>16,145</td>
+                        <td>16,145</td>
+                        <td>16,145</td>
+                    </tr>
+                </tfoot>
+            </table>
+        </section>
+
+<section class="dashboard">
+    <h2>Civic &amp; Climate Indicators</h2>
+
+    <div class="metric-card">
+        <label for="temp-gauge">Average July Peak Temperature (31°C)</label>
+        <meter id="temp-gauge" min="-10" max="45" value="31" low="10" high="30" optimum="22">31</meter>
+        <span class="metric-note">Scale: -10°C to 45°C (Optimum: 22°C)</span>
+    </div>
+
+    <div class="metric-card">
+        <label for="green-gauge">Urban Green Space Coverage (38%)</label>
+        <meter id="green-gauge" min="0" max="100" value="38" low="20" high="70" optimum="60">38%</meter>
+        <span class="metric-note">EU Municipal Target: &gt;40%</span>
+    </div>
+
+    <div class="metric-card">
+        <label for="park-renovation">Poroineanu Park Infrastructure Project (82%)</label>
+        <progress id="park-renovation" value="82" max="100">82%</progress>
+        <span class="metric-note">Phase 3 of 4: Lighting &amp; Path Restoration</span>
+    </div>
+</section>
+    </main>
+
+    <footer>
+        <nav aria-label="footer-nav">
+            <ul>
+                <li>
+                    <span class="copyright">Copyright protected. All rights reserved.</span>
+                </li>
+                <li>
+                    <time datetime="2026-10-26">Updated: November 02, 2026</time>
+                </li>
+            </ul>
+            <a href="https://github.com" target="_blank" rel="noopener noreferrer">View on GitHub</a>
+        </nav>
+    </footer>
 </body>
 </html>

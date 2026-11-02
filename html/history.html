@@ -2,21 +2,22 @@
 <html lang="en">
 <head>
     <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0 ">
-    <title>History</title>
-    <link rel="stylesheet" href="/css/style.css">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Caracal - History "&amp;" Architecture</title>
+    <link rel="stylesheet" href="../css/style.css">
+    <link rel="stylesheet" href="../css/history_style.css">
 </head>
 <body>
     <header>
         <div class="header-inner">
             <a href="index.html" class="logo">
-                <img src="images/caracal_logo.png" alt="Caracal Logo">
+                <img src="../images/caracal_logo.png" alt="Caracal Logo">
             </a>
-            <nav>
+            <nav aria-label="header-nav">
                 <ul>
                     <li><a href="index.html">Home</a></li>
                     <li><a href="wonders.html">Wonders</a></li>
-                    <li><a href="history.html">History</a></li>
+                    <li><a href="history.html" class="active">History</a></li>
                     <li><a href="culture.html">Culture</a></li>
                     <li><a href="transit.html">Transit</a></li>
                     <li><a href="facts.html">Facts</a></li>
@@ -26,5 +27,114 @@
         </div>
     </header>
 
+    <div class="page-intro">
+        <h1>History of Caracal</h1>
+        <h3>From Ancient Imperial Roots to Royal Princely Court</h3>
+    </div>
+
+    <main>
+        <section class="essay-container">
+            <p>
+                The historical roots of Caracal stretch back to antiquity, deeply connected to the nearby Roman 
+                fortress of <em>Romula</em> (modern-day Reșca). Strategically located in the fertile Olt valley, 
+                the settlement thrived as a crucial crossroads for military and merchant routes across Roman Dacia. 
+                Etymological tradition links the city's name to Roman Emperor Marcus Aurelius Antoninus-famously known as 
+                <strong>Caracalla</strong>-who conducted military campaigns in the region during the early 3rd century AD.
+            </p>
+            <p>
+                During the Late Middle Ages, Caracal transformed into an influential Wallachian crown estate. 
+                The town received its first formal documentary attestation on November 17, 1538, in a royal charter 
+                issued by Voivode Radu Paisie. Later in the 16th century, Prince <strong>Mihai Viteazul</strong> 
+                (Michael the Brave) selected Caracal as his secondary princely residence, constructing a royal court, 
+                administrative citadel, and church that turned the town into a strategic power base in Oltenia.
+            </p>
+            <p>
+                The 19th century ushered in an era of rapid modernization and architectural elegance. As the capital 
+                of historic Romanați County, Caracal became a bustling grain trading hub. Wealthy landowners and civic 
+                patrons commissioned Austrian and French architects to design grand Neo-Renaissance public buildings, 
+                culminating in the inauguration of the iconic National Theatre in 1901 and one of Central Europe's largest 
+                natural urban parks in 1908.
+            </p>
+        </section>
+
+        <figure class="feature">
+            <picture>
+                <source 
+                srcset="../images/history_old_town_carcacal_alt.jpeg" 
+                media="(max-width: 600px)" 
+                type="image/jpeg">
+                <source 
+                srcset="../images/history_old_town_carcacal.jpeg" 
+                media="(min-width: 601px)" 
+                type="image/jpeg">
+                <img src="../images/history_old_town_carcacal.jpeg" alt="Caracal Union Square in the late 19th century">
+            </picture>
+            <figcaption>
+                Caracal Union Square (Piața Unirii) &amp; Commercial Center, Late 19th Century
+            </figcaption>
+        </figure>
+
+        <section class="timeline-container">
+            <h2>Key Historical Milestones</h2>
+
+            <dl>
+                <div class="timeline-item">
+                    <dt><time datetime="0215">215 AD</time> - Roman Dacian Frontier</dt>
+                    <dd>
+                        <p>Roman Emperor Caracalla inspects the military defenses at nearby Castra Romula, establishing imperial garrisons that gave the region its enduring Latin name.</p>
+                    </dd>
+                </div>
+
+                <div class="timeline-item">
+                    <dt><time datetime="1538-11-17">1538</time> - First Royal Charter</dt>
+                    <dd>
+                        <p>Voivode Radu Paisie signs the official charter granting royal town rights to Caracal, marking its first formal entry in Wallachian state registries.</p>
+                    </dd>
+                </div>
+
+                <div class="timeline-item">
+                    <dt><time datetime="1598">1598</time> - Princely Residence of Michael the Brave</dt>
+                    <dd>
+                        <p>Mihai Viteazul builds a princely court and military headquarters in Caracal, utilizing the town as a primary base during his campaign to unify Wallachia, Transylvania, and Moldavia.</p>
+                    </dd>
+                </div>
+
+                <div class="timeline-item">
+                    <dt><time datetime="1848">1848</time> - Wallachian Revolution</dt>
+                    <dd>
+                        <p>Caracal becomes a major revolutionary staging ground under General Gheorghe Magheru, hosting military encampments for the constitutionalist forces of Oltenia.</p>
+                    </dd>
+                </div>
+
+                <div class="timeline-item">
+                    <dt><time datetime="1901">1901</time> - National Theatre Completion</dt>
+                    <dd>
+                        <p>Designed by Austrian architect Anton Buryán, the Neo-Renaissance Caracal National Theatre officially opens its doors, establishing the town as a regional cultural capital.</p>
+                    </dd>
+                </div>
+
+                <div class="timeline-item">
+                    <dt><time datetime="1908">1908</time> - Constantin Poroineanu Park Dedication</dt>
+                    <dd>
+                        <p>Landscaping finishes on the massive 25-hectare natural park funded by philanthropist Constantin Poroineanu, featuring rare tree species and serpentine lakes.</p>
+                    </dd>
+                </div>
+            </dl>
+        </section>
+    </main>
+
+    <footer>
+        <nav aria-label="footer-nav">
+            <ul>
+                <li>
+                    <span class="copyright">Copyright protected. All rights reserved.</span>
+                </li>
+                <li>
+                    <time datetime="2026-11-02">Updated: November 2, 2026</time>
+                </li>
+            </ul>
+            <a href="https://github.com" target="_blank" rel="noopener noreferrer">View on GitHub</a>
+        </nav>
+    </footer>
 </body>
 </html>
