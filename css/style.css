@@ -16,6 +16,7 @@
     --general-accent-color4: rgb(238, 103, 6);
     --general-accent-color5: rgb(236, 134, 134);
     --general-accent-color6: rgb(227, 180, 180);
+    --general-accent-color7: #4a5568;
     --brand-accent: rgb(249, 20, 135);
     --card-accent1: rgb(208, 27, 27);
     --card-accent2: rgb(202, 207, 60);
@@ -85,6 +86,7 @@ header nav li a.active {
     border-color: var(--general-accent-color0);
 }
 
+/* page intro */
 .page-intro{
     margin-top: 10px;
     padding: 1em 5em;
@@ -99,7 +101,16 @@ header nav li a.active {
     margin-top: 1rem;
 }
 
-/* Footer */
+.page-intro h3{
+    font-size: 1.1em;
+    padding-top:0.4em;
+    color:var(--general-accent-color7);
+    font-style: italic;
+    text-align: center;
+
+}
+
+/* footer */
 footer {
     padding: 1.5rem 2rem;
     background-color: var(--footer-bg-color);

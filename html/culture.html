@@ -2,22 +2,23 @@
 <html lang="en">
 <head>
     <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0 ">
-    <title>Culture</title>
-    <link rel="stylesheet" href="/css/style.css">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Culture &amp; Arts</title>
+    <link rel="stylesheet" href="../css/style.css">
+    <link rel="stylesheet" href="../css/culture_style.css">
 </head>
 <body>
     <header>
         <div class="header-inner">
             <a href="index.html" class="logo">
-                <img src="images/caracal_logo.png" alt="Caracal Logo">
+                <img src="../images/caracal_logo.png" alt="Caracal Logo">
             </a>
-            <nav>
+            <nav aria-label="header-nav">
                 <ul>
                     <li><a href="index.html">Home</a></li>
                     <li><a href="wonders.html">Wonders</a></li>
                     <li><a href="history.html">History</a></li>
-                    <li><a href="culture.html">Culture</a></li>
+                    <li><a href="culture.html" class="active">Culture</a></li>
                     <li><a href="transit.html">Transit</a></li>
                     <li><a href="facts.html">Facts</a></li>
                     <li><a href="quiz.html">Quiz</a></li>
@@ -26,5 +27,101 @@
         </div>
     </header>
 
+    <main class="culture-container">
+        <div class="page-intro">
+            <h1>Cultural Heritage &amp; Performing Arts</h1>
+            <h3>The National Theatre, Oltenian Folklore &amp; Local Institutions</h3>
+        </div>
+
+        <section class="video-showcase">
+            <h2>Featured Documentary: National Theatre Tour</h2>
+            <div class="video-wrapper">
+                <video controls poster="../images/caracal_national_theatre.jpg" preload="metadata">
+                    <source src="../videos/caracal_theatre_tour.mp4" type="video/mp4">
+                    <source src="../media/theatre_tour.webm" type="video/webm">
+                    <track kind="subtitles" src="../media/subtitles_en.vtt" srclang="en" label="English">
+                    Your browser does not support HTML5 video elements.
+                </video>
+            </div>
+            <p class="media-caption">
+                An architectural and historical walkthrough of the Neo-Renaissance Caracal National Theatre.
+            </p>
+        </section>
+
+        <section class="audio-archive">
+            <h2>Traditional Music &amp; Audio Recordings</h2>
+            <div class="audio-grid">
+                <article class="audio-card">
+                    <h3>Hora de la Caracal</h3>
+                    <img src="../images/culture_hora.jpg" alt="hora picture">
+                    <audio controls preload="none">
+                        <source src="../audio/caracal_hora.mp3" type="audio/mpeg">
+                        <source src="../media/hora_caracal.ogg" type="audio/ogg">
+                        Your browser does not support HTML5 audio.
+                    </audio>
+                    <p>Traditional Oltenian dance recorded by local folklore ensembles.</p>
+                </article>
+
+                <article class="audio-card">
+                    <h3>Romanați Poetry Recital</h3>
+                    <img src="../images/culture_virgil_carianopol.png" alt="virgil writter picture">
+                    <audio controls preload="none">
+                        <source src="../audio/recital_poetry.mp3" type="audio/mpeg">
+                        Your browser does not support HTML5 audio.
+                    </audio>
+                    <p>Archival recital celebrating the poetry of Virgil Carianopol.</p>
+                </article>
+            </div>
+        </section>
+
+        <section class="institutions-section">
+            <h2>Cultural Landmarks</h2>
+            <div class="institution-grid">
+                <article class="institution-card">
+                    <div class="card-image">
+                        <img src="../images/caracal_museum.jpg" alt="Romanați County Museum">
+                    </div>
+                    <div class="card-content">
+                        <h3>Romanați County Museum</h3>
+                        <p>Housing over 20,000 archaeological artifacts from Castra Romula and medieval Wallachia.</p>
+                    </div>
+                </article>
+
+                <article class="institution-card">
+                    <div class="card-image">
+                        <img src="../images/caracal_library.jpg" alt="Virgil Carianopol Municipal Library">
+                    </div>
+                    <div class="card-content">
+                        <h3>Municipal Library</h3>
+                        <p>Named after poet Virgil Carianopol, holding rare interwar manuscripts and local historical archives.</p>
+                    </div>
+                </article>
+
+                <article class="institution-card">
+                    <div class="card-image">
+                        <img src="../images/caracal_theatre_interior.jpg" alt="National Theatre Stage">
+                    </div>
+                    <div class="card-content">
+                        <h3>The Great Stage</h3>
+                        <p>Host to annual national theatre festivals, classical concerts, and traditional revue shows.</p>
+                    </div>
+                </article>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <nav aria-label="footer-nav">
+            <ul>
+                <li>
+                    <span class="copyright">Copyright protected. All rights reserved.</span>
+                </li>
+                <li>
+                    <time datetime="2026-11-03">Updated: November 03, 2026</time>
+                </li>
+            </ul>
+            <a href="https://github.com" target="_blank" rel="noopener noreferrer">View on GitHub</a>
+        </nav>
+    </footer>
 </body>
 </html>

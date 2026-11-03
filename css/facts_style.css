@@ -1,79 +1,80 @@
-:root{
-   --facts-slate: #4a5568;
+:root {
+    --navy: #1b365d;
+    --gold: #c59b27;
+    --slate: #4a5568;
+    --border-color: #e2e8f0;
+    --bg-card: #fcfbf9;
+    --bg-alt: #f1f5f9;
 }
 
-.page-intro h3{
-    font-size: 1.15rem;
-    padding-top: 0.7rem;
-    text-align: center;
-    font-style: italic;
-    font-weight: normal;
-    color: var(--facts-slate);
-
-}
-
-.data-section{
-    background-color: #ffcccc;
-    border: 1px solid #e2e8f0;
+.data-section {
+    background-color: #ffffff;
+    border: 1px solid var(--border-color);
     max-width: 800px;
     margin: 2rem auto;
-    border-radius: 20px;
+    border-radius: 12px;
+    padding: 1.5rem;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.03);
 }
 
-.data-section caption{
-    margin-bottom: 0.7rem;
-    font-size: 1.5rem;
-    border-bottom: 2px solid rgb(255, 1, 1);
+.data-section caption {
+    margin-bottom: 1rem;
+    font-size: 1.3rem;
+    font-weight: bold;
+    color: var(--navy);
+    border-bottom: 2px solid var(--gold);
+    padding-bottom: 0.4rem;
 }
 
-.data-section table{
-    max-width: 600px;
+.data-section table {
+    width: 100%;
     border-collapse: collapse;
-    margin: 2rem auto;
-    width:100%;
-    border: 1px solid black;
-}
-.data-section > table th, .data-section td{
-    border: 1px solid black;
-    text-align: center;
-    white-space: no-wrap;
-    padding: 5px;
+    margin: 1rem auto;
+    border: 1px solid var(--border-color);
 }
 
-.data-section > table tfoot,
-.data-section > table thead{
+.data-section th, 
+.data-section td {
+    border: 1px solid var(--border-color);
+    text-align: center;
+    white-space: nowrap;
+    padding: 8px 12px;
+}
+
+.data-section thead,
+.data-section tfoot {
+    background-color: var(--navy);
+    color: #ffffff;
     font-weight: bold;
 }
 
-.data-section table tr:nth-child(odd){
-    background-color: var(--general-accent-color5);
+.data-section thead th {
+    border-color: #2c4d75;
 }
 
-.data-section table tr:nth-child(even){
-    background-color: var(--general-accnt-color6);
+.data-section tbody tr:nth-child(even) {
+    background-color: var(--bg-card);
 }
 
-.dashboard{
-    margin: 2rem auto;
-    max-width: 900px;
-    align-items: center;
-    justify-content: space-around;
+.data-section tbody tr:nth-child(odd) {
+    background-color: #ffffff;
 }
 
+/* Dashboard Section */
 .dashboard {
-    max-width: 900px;
+    max-width: 800px;
     margin: 2rem auto;
     padding: 1.5rem;
     background-color: #ffffff;
-    border: 1px solid #e2e8f0;
+    border: 1px solid var(--border-color);
     border-radius: 12px;
-    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.04);
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.03);
 }
 
 .dashboard h2 {
-    color: var(--general-accent-color0);
+    color: var(--navy);
     margin-bottom: 1.5rem;
-    border-bottom: 2px solid #c59b27;
+    border-bottom: 2px solid var(--gold);
     padding-bottom: 0.5rem;
 }
 
@@ -81,30 +82,30 @@
     display: flex;
     flex-direction: column;
     gap: 0.4rem;
-    margin-bottom: 1.5rem;
+    margin-bottom: 1.2rem;
     padding: 1rem;
-    background-color: #fcfbf9;
+    background-color: var(--bg-card);
     border: 1px solid #ebd59b;
     border-radius: 8px;
 }
 
 .metric-card label {
     font-weight: bold;
-    color: #1b365d;
+    color: var(--navy);
     font-size: 0.95rem;
 }
 
 .metric-note {
     font-size: 0.8rem;
-    color: #64748b;
+    color: var(--slate);
     font-style: italic;
 }
 
 meter, progress {
     width: 100%;
-    height: 22px;
+    height: 20px;
     border-radius: 10px;
-    accent-color: #c59b27; 
+    accent-color: var(--gold); 
 }
 
 progress {
@@ -113,6 +114,41 @@ progress {
 
 meter {
     background: #e2e8f0;
-    border-radius: 10px;
     border: 1px solid #cbd5e1;
+}
+
+.graphics {
+    max-width: 800px;
+    margin: 2rem auto;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1.5rem;
+    justify-content: center;
+}
+
+.graphics-card {
+    flex: 1 1 340px;
+    padding: 1.2rem;
+    border: 1px solid var(--border-color);
+    border-radius: 12px;
+    background: #ffffff;
+    text-align: center;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.03);
+}
+
+.graphics-card > h3 {
+    margin-bottom: 1rem; 
+    color: var(--navy);
+    font-size: 1.1rem;
+}
+
+.seal-bg { fill: var(--navy); stroke: var(--gold); stroke-width: 4; }
+.seal-accent { fill: var(--gold); }
+.seal-dark { fill: var(--navy); }
+.seal-text { 
+    fill: var(--gold); 
+    font-family: sans-serif; 
+    font-size: 11px; 
+    font-weight: bold; 
+    letter-spacing: 1px;
 }

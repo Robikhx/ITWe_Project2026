@@ -2,8 +2,8 @@
 <html lang="en">
 <head>
     <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0 ">
-    <title>Facts</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Facts &amp; Demographics</title>
     <link rel="stylesheet" href="../css/style.css">
     <link rel="stylesheet" href="../css/facts_style.css">
 </head>
@@ -29,89 +29,121 @@
 
     <main class="facts-container">
         <div class="page-intro">
-            <h1>Caracal by the Numbers: Facts &amp; Demographics</h1>
+            <h1>Caracal by the Numbers</h1>
             <h3>Statistical records, climate data &amp; civic metrics</h3>
         </div>
 
+        <!-- Data Table Section -->
         <section class="data-section">
             <table>
-                <caption>Population Distribution between 1900 and 2000</caption>
+                <caption>Population Demographics (1992–2021)</caption>
                 <thead>
                     <tr>
-                        <th scope="col">Category</th>
+                        <th scope="col" rowspan="2">Census Year</th>
                         <th scope="col" colspan="2">Gender Distribution</th>
-                        <th scope="col" rowspan="2">Total population</th>
+                        <th scope="col" rowspan="2">Total Population</th>
                     </tr>
                     <tr>
-                        <th scope="col">Census Year</th>
                         <th scope="col">Male</th>
                         <th scope="col">Female</th>
                     </tr>
                 </thead>
                 <tbody>
                     <tr>
-                        <td>1992 Census</td>
+                        <th scope="row">1992 Census</th>
                         <td>19,210</td>
                         <td>19,920</td>
                         <td>39,130</td>
                     </tr>
                     <tr>
-                        <td>1992 Census</td>
-                        <td>19,210</td>
-                        <td>19,920</td>
-                        <td>39,130</td>
+                        <th scope="row">2002 Census</th>
+                        <td>16,950</td>
+                        <td>17,675</td>
+                        <td>34,625</td>
                     </tr>
                     <tr>
-                        <td>1992 Census</td>
-                        <td>19,210</td>
-                        <td>19,920</td>
-                        <td>39,130</td>
+                        <th scope="row">2011 Census</th>
+                        <td>15,100</td>
+                        <td>15,854</td>
+                        <td>30,954</td>
                     </tr>
                     <tr>
-                        <td>1992 Census</td>
-                        <td>19,210</td>
-                        <td>19,920</td>
-                        <td>39,130</td>
-                    </tr>
-                    <tr>
-                        <td>1992 Census</td>
-                        <td>19,210</td>
-                        <td>19,920</td>
-                        <td>39,130</td>
+                        <th scope="row">2021 Census</th>
+                        <td>13,320</td>
+                        <td>14,083</td>
+                        <td>27,403</td>
                     </tr>
                 </tbody>
                 <tfoot>
                     <tr>
-                        <td>Summary</td>
+                        <th scope="row">Average (1992–2021)</th>
                         <td>16,145</td>
-                        <td>16,145</td>
-                        <td>16,145</td>
+                        <td>16,883</td>
+                        <td>33,028</td>
                     </tr>
                 </tfoot>
             </table>
         </section>
 
-<section class="dashboard">
-    <h2>Civic &amp; Climate Indicators</h2>
+        <section class="dashboard">
+            <h2>Civic &amp; Climate Indicators</h2>
 
-    <div class="metric-card">
-        <label for="temp-gauge">Average July Peak Temperature (31°C)</label>
-        <meter id="temp-gauge" min="-10" max="45" value="31" low="10" high="30" optimum="22">31</meter>
-        <span class="metric-note">Scale: -10°C to 45°C (Optimum: 22°C)</span>
-    </div>
+            <div class="metric-card">
+                <label for="temp-gauge">Average July Peak Temperature (31°C)</label>
+                <meter id="temp-gauge" min="-10" max="45" value="31" low="10" high="30" optimum="22">31°C</meter>
+                <span class="metric-note">Scale: -10°C to 45°C (Optimum: 22°C)</span>
+            </div>
 
-    <div class="metric-card">
-        <label for="green-gauge">Urban Green Space Coverage (38%)</label>
-        <meter id="green-gauge" min="0" max="100" value="38" low="20" high="70" optimum="60">38%</meter>
-        <span class="metric-note">EU Municipal Target: &gt;40%</span>
-    </div>
+            <div class="metric-card">
+                <label for="green-gauge">Urban Green Space Coverage (38%)</label>
+                <meter id="green-gauge" min="0" max="100" value="38" low="20" high="70" optimum="60">38%</meter>
+                <span class="metric-note">EU Municipal Target: &gt;40%</span>
+            </div>
 
-    <div class="metric-card">
-        <label for="park-renovation">Poroineanu Park Infrastructure Project (82%)</label>
-        <progress id="park-renovation" value="82" max="100">82%</progress>
-        <span class="metric-note">Phase 3 of 4: Lighting &amp; Path Restoration</span>
-    </div>
-</section>
+            <div class="metric-card">
+                <label for="park-renovation">Poroineanu Park Infrastructure Project (82%)</label>
+                <progress id="park-renovation" value="82" max="100">82%</progress>
+                <span class="metric-note">Phase 3 of 4: Lighting &amp; Path Restoration</span>
+            </div>
+        </section>
+
+        <section class="graphics">
+            <div class="graphics-card">
+                <h3>Vector Seal (SVG)</h3>
+                <svg viewBox="0 0 200 200" width="180" height="180" class="city-seal">
+                    <!-- outer circles -->
+                    <circle cx="100" cy="100" r="95" class="seal-bg" />
+                    <circle cx="100" cy="100" r="85" fill="none" stroke="var(--gold)" stroke-width="1.5" stroke-dasharray="4 2" />
+
+                    <!-- text labels -->
+                    <text x="100" y="32" text-anchor="middle" class="seal-text">CARACAL</text>
+                    <text x="100" y="160" text-anchor="middle" class="seal-text">HISTORIC SEAL</text>
+
+                    <!-- middle shield -->
+                    <polygon points="100,45 140,65 140,115 100,145 60,115 60,65" class="seal-accent" />
+                    <polygon points="100,52 132,68 132,112 100,138 68,112 68,68" class="seal-dark" />
+
+                    <!-- tower wall & turrets -->
+                    <rect x="85" y="85" width="30" height="35" class="seal-accent" />
+                    <rect x="85" y="77" width="7" height="8" class="seal-accent" />
+                    <rect x="96.5" y="77" width="7" height="8" class="seal-accent" />
+                    <rect x="108" y="77" width="7" height="8" class="seal-accent" />
+
+                    <!-- tower Gate -->
+                    <rect x="93" y="105" width="14" height="15" rx="7" class="seal-dark" />
+
+                    <!-- header star -->
+                    <polygon points="100,55 102,61 108,61 103,64 105,70 100,66 95,70 97,64 92,61 98,61" class="seal-accent" />
+                </svg>
+            </div>
+
+            <div class="graphics-card">
+                <h3>Census Trend (1992–2021) (Canvas)</h3>
+                <canvas id="popChart" width="380" height="220">
+                    Population chart fallback: 39.1k (1992), 34.6k (2002), 31.0k (2011), 27.4k (2021).
+                </canvas>
+            </div>
+        </section>
     </main>
 
     <footer>
@@ -121,11 +153,13 @@
                     <span class="copyright">Copyright protected. All rights reserved.</span>
                 </li>
                 <li>
-                    <time datetime="2026-10-26">Updated: November 02, 2026</time>
+                    <time datetime="2026-11-02">Updated: November 02, 2026</time>
                 </li>
             </ul>
             <a href="https://github.com" target="_blank" rel="noopener noreferrer">View on GitHub</a>
         </nav>
     </footer>
+
+    <script src="../js/canvas_chart.js"></script>
 </body>
 </html>
