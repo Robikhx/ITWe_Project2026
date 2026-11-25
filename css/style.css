@@ -7,30 +7,28 @@
 }
 
 :root {
-    --header-bg-color: #1b365d;
-    --footer-bg-color: #1b365d;
-    --general-accent-color0: #1b365d;
-    --general-accent-color1: #c59b27;
-    --general-accent-color2: #fef8ea;
-    --general-accent-color3: #c59b27;
-    --general-accent-color4: #8c6b12;
-    --general-accent-color5: #e2e8f0;
-    --general-accent-color6: #f8fafc;
+    --header-bg-color: rgb(30, 236, 255);
+    --footer-bg-color: rgb(73, 152, 139);
+    --general-accent-color0: rgb(24, 26, 68);
+    --general-accent-color1: rgb(37, 142, 247);
+    --general-accent-color2: rgb(189, 221, 253);
+    --general-accent-color3: rgb(207, 104, 13);
+    --general-accent-color4: rgb(238, 103, 6);
+    --general-accent-color5: rgb(236, 134, 134);
+    --general-accent-color6: rgb(227, 180, 180);
     --general-accent-color7: #4a5568;
-    --brand-accent: #c59b27;
-    --card-accent1: #fef8ea;
-    --card-accent2: #fef8ea;
-    --card-accent3: #fef8ea;
-    --card-accent4: #fef8ea;
-    --card-accent5: #fef8ea;
-    --card-accent6: #fef8ea;
+    --brand-accent: rgb(249, 20, 135);
+    --card-accent1: rgb(208, 27, 27);
+    --card-accent2: rgb(202, 207, 60);
+    --card-accent3: rgb(146, 247, 149);
+    --card-accent4: rgb(250, 118, 151);
+    --card-accent5: rgb(213, 129, 173);
+    --card-accent6: rgb(149, 239, 234);
 }
 
 body {
     font-family: Arial, sans-serif;
-    color: #2b2b2b;
-    background-color: #fafafa;
-    padding-top: 75px; /* offset for the fixed header */
+    padding-top: 75px; /* offset for body */
 }
 
 /* header */
@@ -41,7 +39,7 @@ header {
     width: 100%;
     z-index: 100;
     background-color: var(--header-bg-color);
-    box-shadow: 0 2px 5px rgba(10, 10, 10, 0.18)
+    box-shadow: 0 2px 5px rgb(10, 10,10 )
 }
 
 .header-inner {
@@ -68,24 +66,24 @@ header nav ul {
 header nav li a {
     display: inline-block;
     padding: 0.5rem 1rem;
-    border: 2px solid #c59b27;
+    border: 2px solid black;
     border-radius: 20px;
     text-decoration: none;
-    color: #1b365d;
+    color: black;
     font-weight: bold;
-    transition: background-color 0.25s ease, color 0.25s ease;
-    background-color: #ffffff;
+    transition: background-color 1s ease;
+    background-color: white;
 }
 
 header nav li a:hover {
-    background-color: #c59b27;
-    color: #1b365d;
+    background-color: var(--brand-accent);
+    color: white;
 }
 
 header nav li a.active {
-    background-color: #c59b27;
-    color: #1b365d;
-    border-color: #c59b27;
+    background-color: var(--general-accent-color0);
+    color: #ffffff;
+    border-color: var(--general-accent-color0);
 }
 
 /* page intro */
@@ -116,7 +114,6 @@ header nav li a.active {
 footer {
     padding: 1.5rem 2rem;
     background-color: var(--footer-bg-color);
-    color: #ffffff;
 }
 
 footer nav ul {
@@ -129,67 +126,10 @@ footer nav ul {
 }
 
 footer a {
-    color: #f4d98b;
+    color: black;
     font-weight: bold;
 }
 
 .copyright::before {
     content: "\00a9 ";
-}
-
-
-/* Shared breadcrumb navigation used on every page. */
-.breadcrumb {
-    max-width: 1100px;
-    margin: 1rem auto 0 auto;
-    padding: 0 1.5rem;
-    color: var(--general-accent-color7);
-    font-size: 1rem;
-}
-
-.breadcrumb ol {
-    display: flex;
-    flex-wrap: wrap;
-    list-style: none;
-    gap: 0.5rem;
-}
-
-.breadcrumb li + li::before {
-    content: "/";
-    margin-right: 0.5rem;
-    color: #c59b27;
-    font-weight: bold;
-}
-
-.breadcrumb a {
-    color: #1b365d;
-    font-weight: bold;
-    text-decoration: none;
-}
-
-.breadcrumb a:hover {
-    text-decoration: underline;
-}
-
-.breadcrumb .current-page {
-    color: #4a5568;
-}
-
-.breadcrumb ol li:first-child.current-page {
-    color: #1b365d;
-    font-weight: bold;
-}
-
-@media print {
-    header,
-    footer,
-    .breadcrumb {
-        display: none !important;
-    }
-
-    body {
-        padding-top: 0;
-        background: #ffffff;
-        color: #000000;
-    }
 }
