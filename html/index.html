@@ -3,7 +3,8 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Caracal</title>
+    <title>Caracal — Discover the City</title>
+    <link rel="icon" type="image/x-icon" href="../images/favicon.ico">
     <link rel="stylesheet" href="../css/style.css">
     <link rel="stylesheet" href="../css/home_style.css">
 </head>
@@ -13,7 +14,7 @@
             <a href="index.html" class="logo">
                 <img src="../images/caracal_logo.png" alt="Caracal Logo">
             </a>
-            <nav aria-label="header-nav">
+            <nav aria-label="Main navigation">
                 <ul>
                     <li><a href="index.html" class="active">Home</a></li>
                     <li><a href="wonders.html">Wonders</a></li>
@@ -22,10 +23,17 @@
                     <li><a href="transit.html">Transit</a></li>
                     <li><a href="facts.html">Facts</a></li>
                     <li><a href="quiz.html">Quiz</a></li>
+                    <li><a href="contact.html">Contact</a></li>
                 </ul>
             </nav>
         </div>
     </header>
+    <nav class="breadcrumb" aria-label="Breadcrumb">
+        <ol>
+            <li class="current-page">Home</li>
+        </ol>
+    </nav>
+
 
     <section class="hero">
         <span class="badge">Historic City</span>
@@ -42,34 +50,46 @@
 
     <main class="portal-grid">
         <article class="wondersArticle">
-            <h3>Wonders</h3>
-            <img src="images/caracal_clock.jpg" alt="Wonders Card Picture">
-            <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Ducimus cum, saepe earum enim, aspernatur et harum sed accusantium iure nihil, animi inventore reiciendis aperiam! Odit maiores quos quod cupiditate placeat.</p>
+            <a class="portal-card-link" href="wonders.html">
+                <h3>Wonders</h3>
+                <img src="../images/wonder_crane.jpg" alt="Wonders in Caracal">
+                <p>Discover the stories, local legends and curious details behind Caracal’s famous wonders.</p>
+            </a>
         </article>
         <article class="historyArticle">
-            <h3>History</h3>
-            <img src="images/caracal_justice_pallace.jpg" alt="History Card Picture">
-            <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Ducimus cum, saepe earum enim, aspernatur et harum sed accusantium iure nihil, animi inventore reiciendis aperiam! Odit maiores quos quod cupiditate placeat.</p>
+            <a class="portal-card-link" href="history.html">
+                <h3>History</h3>
+                <img src="../images/caracal_justice_pallace.jpg" alt="History in Caracal">
+                <p>Explore the city’s royal charter, its links to Roman history and its distinctive architecture.</p>
+            </a>
         </article>
         <article class="cultureArticle">
-            <h3>Culture</h3>
-            <img src="images/caracal_culture.jpg" alt="Culture Card Picture">
-            <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Ducimus cum, saepe earum enim, aspernatur et harum sed accusantium iure nihil, animi inventore reiciendis aperiam! Odit maiores quos quod cupiditate placeat.</p>
+            <a class="portal-card-link" href="culture.html">
+                <h3>Culture</h3>
+                <img src="../images/caracal_culture.jpg" alt="Culture in Caracal">
+                <p>Meet Caracal’s cultural landmarks, traditional music, theatre and literary heritage.</p>
+            </a>
         </article>
         <article class="transitArticle">
-            <h3>Transit</h3>
-            <img src="images/plane_card.jpg" alt="Transit Card Picture">
-            <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Ducimus cum, saepe earum enim, aspernatur et harum sed accusantium iure nihil, animi inventore reiciendis aperiam! Odit maiores quos quod cupiditate placeat.</p>
+            <a class="portal-card-link" href="transit.html">
+                <h3>Transit</h3>
+                <img src="../images/caracal_clock.jpg" alt="Transit in Caracal">
+                <p>Find an overview of the railway connections, local routes and ways to get around.</p>
+            </a>
         </article>
         <article class="factsArticle">
-            <h3>Facts</h3>
-            <img src="images/facts_card.png" alt="Facts Card Picture">
-            <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Ducimus cum, saepe earum enim, aspernatur et harum sed accusantium iure nihil, animi inventore reiciendis aperiam! Odit maiores quos quod cupiditate placeat.</p>
+            <a class="portal-card-link" href="facts.html">
+                <h3>Facts</h3>
+                <img src="../images/facts_card.png" alt="Facts in Caracal">
+                <p>See the population figures, civic indicators and other facts presented about the city.</p>
+            </a>
         </article>
         <article class="quizArticle">
-            <h3>Quiz</h3>
-            <img src="images/quiz_card.png" alt="Quiz Card Picture">
-            <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Ducimus cum, saepe earum enim, aspernatur et harum sed accusantium iure nihil, animi inventore reiciendis aperiam! Odit maiores quos quod cupiditate placeat.</p>
+            <a class="portal-card-link" href="quiz.html">
+                <h3>Quiz</h3>
+                <img src="../images/quiz_card.png" alt="Quiz in Caracal">
+                <p>Test what you have learned about Caracal with twelve questions from across the site.</p>
+            </a>
         </article>
     </main>
 
@@ -80,10 +100,10 @@
                     <span class="copyright">Copyright protected. All rights reserved.</span>
                 </li>
                 <li>
-                    <time datetime="2026-10-26">Updated: November 02, 2026</time>
+                    <time datetime="2026-11-25">Updated: November 25, 2026</time>
                 </li>
             </ul>
-            <a href="https://github.com" target="_blank" rel="noopener noreferrer">View on GitHub</a>
+            <a href="https://github.com/Robikhx/ITWe_Project" target="_blank" rel="noopener noreferrer">View on GitHub</a>
         </nav>
     </footer>
 </body>

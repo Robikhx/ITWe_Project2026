@@ -2,17 +2,23 @@
 <html lang="en">
 <head>
     <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0 ">
-    <title>Quiz</title>
-    <link rel="stylesheet" href="/css/style.css">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Test your knowledge of Caracal's history, culture, facts, transport and famous wonders.">
+    <title>Caracal Knowledge Quiz</title>
+    <link rel="icon" type="image/x-icon" href="../images/favicon.ico">
+    <link rel="stylesheet" href="../css/style.css">
+    <link rel="stylesheet" href="../css/quiz_style.css">
+    <script src="../js/quiz.js" defer></script>
 </head>
 <body>
+    <a href="#main-content" class="skip-link">Skip to main content</a>
+
     <header>
         <div class="header-inner">
             <a href="index.html" class="logo">
-                <img src="images/caracal_logo.png" alt="Caracal Logo">
+                <img src="../images/caracal_logo.png" alt="Caracal Logo">
             </a>
-            <nav>
+            <nav aria-label="Main navigation">
                 <ul>
                     <li><a href="index.html">Home</a></li>
                     <li><a href="wonders.html">Wonders</a></li>
@@ -20,11 +26,201 @@
                     <li><a href="culture.html">Culture</a></li>
                     <li><a href="transit.html">Transit</a></li>
                     <li><a href="facts.html">Facts</a></li>
-                    <li><a href="quiz.html">Quiz</a></li>
+                    <li><a href="quiz.html" class="active">Quiz</a></li>
+                    <li><a href="contact.html">Contact</a></li>
                 </ul>
             </nav>
         </div>
     </header>
+    <nav class="breadcrumb" aria-label="Breadcrumb">
+        <ol>
+            <li><a href="index.html">Home</a></li>
+            <li class="current-page">Quiz</li>
+        </ol>
+    </nav>
 
+
+    <main id="main-content" class="quiz-container">
+        <div class="page-intro">
+            <h1>How Well Do You Know Caracal?</h1>
+            <h3>12 questions about the city's history, culture, facts, transport and famous wonders</h3>
+        </div>
+
+        <section class="quiz-intro" aria-labelledby="quiz-rules-title">
+            <div class="quiz-intro-heading">
+                <span class="quiz-kicker">The Caracal Challenge</span>
+                <h2 id="quiz-rules-title">Ready to test your knowledge?</h2>
+            </div>
+            <p>Choose <strong>one answer</strong> for every question. Each correct answer earns one point, and you will see your score and the correct answers when you finish.</p>
+            <p class="quiz-note">All questions are based on information presented on the other pages of this website.</p>
+        </section>
+
+        <form id="quizForm" class="quiz-form">
+            <section class="question-section" aria-labelledby="history-questions-title">
+                <h2 id="history-questions-title">01 / History</h2>
+
+                <fieldset class="question-card">
+                    <legend><span class="question-number">01</span> On what date was Caracal first mentioned in a royal charter?</legend>
+                    <label class="answer-option" for="q1a"><input type="radio" id="q1a" name="q1" value="1538-11-17" required><span>17 November 1538</span></label>
+                    <label class="answer-option" for="q1b"><input type="radio" id="q1b" name="q1" value="1598-01-01"><span>1 January 1598</span></label>
+                    <label class="answer-option" for="q1c"><input type="radio" id="q1c" name="q1" value="1901-06-15"><span>15 June 1901</span></label>
+                    <label class="answer-option" for="q1d"><input type="radio" id="q1d" name="q1" value="1848-07-01"><span>1 July 1848</span></label>
+                    <p class="question-feedback" id="feedback1"></p>
+                </fieldset>
+
+                <fieldset class="question-card">
+                    <legend><span class="question-number">02</span> Which ruler issued Caracal's first documented royal charter?</legend>
+                    <label class="answer-option" for="q2a"><input type="radio" id="q2a" name="q2" value="Mihai Viteazul" required><span>Mihai Viteazul</span></label>
+                    <label class="answer-option" for="q2b"><input type="radio" id="q2b" name="q2" value="Radu Paisie"><span>Radu Paisie</span></label>
+                    <label class="answer-option" for="q2c"><input type="radio" id="q2c" name="q2" value="Gheorghe Magheru"><span>Gheorghe Magheru</span></label>
+                    <label class="answer-option" for="q2d"><input type="radio" id="q2d" name="q2" value="Constantin Poroineanu"><span>Constantin Poroineanu</span></label>
+                    <p class="question-feedback" id="feedback2"></p>
+                </fieldset>
+            </section>
+
+            <section class="question-section" aria-labelledby="culture-questions-title">
+                <h2 id="culture-questions-title">02 / Culture</h2>
+
+                <fieldset class="question-card">
+                    <legend><span class="question-number">03</span> In which year did the Caracal National Theatre open?</legend>
+                    <label class="answer-option" for="q3a"><input type="radio" id="q3a" name="q3" value="1848" required><span>1848</span></label>
+                    <label class="answer-option" for="q3b"><input type="radio" id="q3b" name="q3" value="1538"><span>1538</span></label>
+                    <label class="answer-option" for="q3c"><input type="radio" id="q3c" name="q3" value="1901"><span>1901</span></label>
+                    <label class="answer-option" for="q3d"><input type="radio" id="q3d" name="q3" value="1908"><span>1908</span></label>
+                    <p class="question-feedback" id="feedback3"></p>
+                </fieldset>
+
+                <fieldset class="question-card">
+                    <legend><span class="question-number">04</span> Which traditional Oltenian dance is featured in the audio archive?</legend>
+                    <label class="answer-option" for="q4a"><input type="radio" id="q4a" name="q4" value="Hora de la Caracal" required><span>Hora de la Caracal</span></label>
+                    <label class="answer-option" for="q4b"><input type="radio" id="q4b" name="q4" value="The Slatina Waltz"><span>The Slatina Waltz</span></label>
+                    <label class="answer-option" for="q4c"><input type="radio" id="q4c" name="q4" value="The Romanați March"><span>The Romanați March</span></label>
+                    <label class="answer-option" for="q4d"><input type="radio" id="q4d" name="q4" value="Hora Unirii"><span>Hora Unirii</span></label>
+                    <p class="question-feedback" id="feedback4"></p>
+                </fieldset>
+
+                <fieldset class="question-card">
+                    <legend><span class="question-number">05</span> The Municipal Library is named after which Romanian poet?</legend>
+                    <label class="answer-option" for="q5a"><input type="radio" id="q5a" name="q5" value="Mihai Eminescu" required><span>Mihai Eminescu</span></label>
+                    <label class="answer-option" for="q5b"><input type="radio" id="q5b" name="q5" value="Tudor Arghezi"><span>Tudor Arghezi</span></label>
+                    <label class="answer-option" for="q5c"><input type="radio" id="q5c" name="q5" value="Virgil Carianopol"><span>Virgil Carianopol</span></label>
+                    <label class="answer-option" for="q5d"><input type="radio" id="q5d" name="q5" value="George Coșbuc"><span>George Coșbuc</span></label>
+                    <p class="question-feedback" id="feedback5"></p>
+                </fieldset>
+            </section>
+
+            <section class="question-section" aria-labelledby="facts-questions-title">
+                <h2 id="facts-questions-title">03 / Facts &amp; Figures</h2>
+
+                <fieldset class="question-card">
+                    <legend><span class="question-number">06</span> According to the 2021 census table, what was Caracal's total population?</legend>
+                    <label class="answer-option" for="q6a"><input type="radio" id="q6a" name="q6" value="39,130" required><span>39,130</span></label>
+                    <label class="answer-option" for="q6b"><input type="radio" id="q6b" name="q6" value="34,625"><span>34,625</span></label>
+                    <label class="answer-option" for="q6c"><input type="radio" id="q6c" name="q6" value="30,954"><span>30,954</span></label>
+                    <label class="answer-option" for="q6d"><input type="radio" id="q6d" name="q6" value="27,403"><span>27,403</span></label>
+                    <p class="question-feedback" id="feedback6"></p>
+                </fieldset>
+
+                <fieldset class="question-card">
+                    <legend><span class="question-number">07</span> What urban green-space coverage is shown in the civic indicators?</legend>
+                    <label class="answer-option" for="q7a"><input type="radio" id="q7a" name="q7" value="18%" required><span>18%</span></label>
+                    <label class="answer-option" for="q7b"><input type="radio" id="q7b" name="q7" value="38%"><span>38%</span></label>
+                    <label class="answer-option" for="q7c"><input type="radio" id="q7c" name="q7" value="58%"><span>58%</span></label>
+                    <label class="answer-option" for="q7d"><input type="radio" id="q7d" name="q7" value="82%"><span>82%</span></label>
+                    <p class="question-feedback" id="feedback7"></p>
+                </fieldset>
+            </section>
+
+            <section class="question-section" aria-labelledby="transit-questions-title">
+                <h2 id="transit-questions-title">04 / Transit</h2>
+
+                <fieldset class="question-card">
+                    <legend><span class="question-number">08</span> How often does Local Bus Line 1 run according to the timetable?</legend>
+                    <label class="answer-option" for="q8a"><input type="radio" id="q8a" name="q8" value="Every 10 minutes" required><span>Every 10 minutes</span></label>
+                    <label class="answer-option" for="q8b"><input type="radio" id="q8b" name="q8" value="Every 20 minutes"><span>Every 20 minutes</span></label>
+                    <label class="answer-option" for="q8c"><input type="radio" id="q8c" name="q8" value="Every 45 minutes"><span>Every 45 minutes</span></label>
+                    <label class="answer-option" for="q8d"><input type="radio" id="q8d" name="q8" value="Once an hour"><span>Once an hour</span></label>
+                    <p class="question-feedback" id="feedback8"></p>
+                </fieldset>
+
+                <fieldset class="question-card">
+                    <legend><span class="question-number">09</span> Where does the County Minibus - Heritage Route travel?</legend>
+                    <label class="answer-option" for="q9a"><input type="radio" id="q9a" name="q9" value="Slatina" required><span>Slatina</span></label>
+                    <label class="answer-option" for="q9b"><input type="radio" id="q9b" name="q9" value="Craiova"><span>Craiova</span></label>
+                    <label class="answer-option" for="q9c"><input type="radio" id="q9c" name="q9" value="Reșca (Castra Romula Ruins)"><span>Reșca (Castra Romula Ruins)</span></label>
+                    <label class="answer-option" for="q9d"><input type="radio" id="q9d" name="q9" value="Bucharest Nord"><span>Bucharest Nord</span></label>
+                    <p class="question-feedback" id="feedback9"></p>
+                </fieldset>
+            </section>
+
+            <section class="question-section" aria-labelledby="wonders-questions-title">
+                <h2 id="wonders-questions-title">05 / The Wonders of Caracal</h2>
+
+                <fieldset class="question-card">
+                    <legend><span class="question-number">10</span> What is the name of the street associated with the cemetery in the Wonders section?</legend>
+                    <label class="answer-option" for="q10a"><input type="radio" id="q10a" name="q10" value="Strada Libertății" required><span>Strada Libertății (Liberty Street)</span></label>
+                    <label class="answer-option" for="q10b"><input type="radio" id="q10b" name="q10" value="Strada Învierii"><span>Strada Învierii (Resurrection Street)</span></label>
+                    <label class="answer-option" for="q10c"><input type="radio" id="q10c" name="q10" value="Strada Gării"><span>Strada Gării (Station Street)</span></label>
+                    <label class="answer-option" for="q10d"><input type="radio" id="q10d" name="q10" value="Strada Băieților"><span>Strada Băieților (Boys' Street)</span></label>
+                    <p class="question-feedback" id="feedback10"></p>
+                </fieldset>
+
+                <fieldset class="question-card">
+                    <legend><span class="question-number">11</span> According to the Wonders page, on which street was the former detention facility located?</legend>
+                    <label class="answer-option" for="q11a"><input type="radio" id="q11a" name="q11" value="Strada Libertății" required><span>Strada Libertății (Liberty Street)</span></label>
+                    <label class="answer-option" for="q11b"><input type="radio" id="q11b" name="q11" value="Strada Învierii"><span>Strada Învierii (Resurrection Street)</span></label>
+                    <label class="answer-option" for="q11c"><input type="radio" id="q11c" name="q11" value="Strada Gării"><span>Strada Gării (Station Street)</span></label>
+                    <label class="answer-option" for="q11d"><input type="radio" id="q11d" name="q11" value="Strada Băieților"><span>Strada Băieților (Boys' Street)</span></label>
+                    <p class="question-feedback" id="feedback11"></p>
+                </fieldset>
+
+                <fieldset class="question-card">
+                    <legend><span class="question-number">12</span> What unusual Roman numeral appears on the railway clock?</legend>
+                    <label class="answer-option" for="q12a"><input type="radio" id="q12a" name="q12" value="IV" required><span>IV</span></label>
+                    <label class="answer-option" for="q12b"><input type="radio" id="q12b" name="q12" value="IIII"><span>IIII</span></label>
+                    <label class="answer-option" for="q12c"><input type="radio" id="q12c" name="q12" value="IX"><span>IX</span></label>
+                    <label class="answer-option" for="q12d"><input type="radio" id="q12d" name="q12" value="VI"><span>VI</span></label>
+                    <p class="question-feedback" id="feedback12"></p>
+                </fieldset>
+            </section>
+
+            <section class="leaderboard-opt-in" aria-labelledby="leaderboard-title">
+                <h2 id="leaderboard-title">Join the session leaderboard</h2>
+                <p>The leaderboard is local to this open page. It is not an online ranking and is cleared when you reload the page.</p>
+                <label class="opt-in-label" for="leaderboardOptIn">
+                    <input type="checkbox" id="leaderboardOptIn" name="leaderboardOptIn">
+                    <span>Add my result to this session's leaderboard</span>
+                </label>
+                <label class="nickname-label" for="nickname">Nickname (optional)</label>
+                <input type="text" id="nickname" name="nickname" maxlength="24" placeholder="e.g. Caracal Explorer">
+            </section>
+
+            <div class="quiz-actions">
+                <button type="submit" class="submit-btn">Check my answers</button>
+                <button type="reset" class="reset-btn">Start again</button>
+            </div>
+        </form>
+
+        <section id="resultSection" class="result-section" aria-labelledby="result-title" aria-live="polite" hidden>
+            <h2 id="result-title">Your result</h2>
+            <p class="score-display"><span id="scoreValue">0 / 12</span></p>
+            <p id="resultMessage"></p>
+
+            <div id="leaderboardSection" class="leaderboard-section" hidden>
+                <h3>Session leaderboard</h3>
+                <ol id="leaderboardList"></ol>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <nav aria-label="Footer navigation">
+            <ul>
+                <li><span class="copyright">Copyright protected. All rights reserved.</span></li>
+                <li><time datetime="2026-11-25">Updated: November 25, 2026</time></li>
+            </ul>
+            <a href="https://github.com/Robikhx/ITWe_Project" target="_blank" rel="noopener noreferrer">View on GitHub</a>
+        </nav>
+    </footer>
 </body>
 </html>
