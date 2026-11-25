@@ -1,0 +1,276 @@
+/* Transit page style */
+
+:root {
+    --navy: #1b365d;
+    --gold: #c59b27;
+    --gold-light: #fef8ea;
+    --gold-border: #ebd59b;
+    --slate: #4a5568;
+    --border-color: #e2e8f0;
+    --section-bg: #ffffff;
+    --card-bg: #fcfbf9;
+    --text-main: #2b2b2b;
+}
+
+body {
+    background-color: #ffffff;
+    color: var(--text-main);
+}
+
+.sr-only {
+    position: absolute;
+    top: -500px;
+    left: 0;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+}
+
+.sr-only:focus {
+    position: static;
+    display: inline-block;
+    width: auto;
+    height: auto;
+    padding: 0.5rem 1rem;
+    background-color: var(--navy);
+    color: #ffffff;
+    font-weight: bold;
+}
+
+/* Breadcrumb Navigation */
+.breadcrumb {
+    max-width: 1100px;
+    margin: 1rem auto 0 auto;
+    padding: 0 1.5rem;
+    font-size: 0.9rem;
+    color: var(--slate);
+}
+
+.breadcrumb ol {
+    display: flex;
+    list-style: none;
+    gap: 0.5rem;
+}
+
+.breadcrumb ol li + li::before {
+    content: "/\00a0";
+    color: var(--gold);
+    font-weight: bold;
+}
+
+.breadcrumb a {
+    color: var(--navy);
+    font-weight: bold;
+    text-decoration: none;
+}
+
+.breadcrumb a:hover {
+    text-decoration: underline;
+}
+
+/* Main Container & Print Button */
+.transit-container {
+    max-width: 1100px;
+    margin: 1.5rem auto 3rem auto;
+    padding: 0 1rem;
+}
+
+.transit-container .page-intro {
+    text-align: center;
+}
+
+.print-btn {
+    margin-top: 1rem;
+    padding: 0.6rem 1.25rem;
+    background-color: var(--navy);
+    color: #ffffff;
+    border: 2px solid var(--gold);
+    border-radius: 8px;
+    font-size: 0.95rem;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background-color 0.25s ease, color 0.25s ease;
+}
+
+.print-btn:hover {
+    background-color: var(--gold);
+    color: var(--navy);
+}
+
+/* Section Containers */
+.routes-section,
+.map-section {
+    max-width: 900px;
+    margin: 2rem auto;
+    padding: 1.5rem;
+    background-color: var(--section-bg);
+    border: 1px solid var(--border-color);
+    border-radius: 12px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.03);
+}
+
+.routes-section h2,
+.map-section h2 {
+    color: var(--navy);
+    border-bottom: 2px solid var(--gold);
+    padding-bottom: 0.5rem;
+    margin-bottom: 1.5rem;
+}
+
+/* Search Bar */
+.route-search {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 0.75rem;
+    margin-bottom: 1.5rem;
+    padding: 1rem;
+    background-color: var(--gold-light);
+    border: 1px solid var(--gold-border);
+    border-radius: 8px;
+}
+
+.route-search label {
+    font-weight: bold;
+    color: var(--navy);
+    font-size: 0.95rem;
+}
+
+.route-search input {
+    flex: 1 1 250px;
+    padding: 0.5rem 0.75rem;
+    background-color: #ffffff;
+    color: var(--text-main);
+    border: 1px solid var(--gold-border);
+    border-radius: 6px;
+    font-size: 0.95rem;
+}
+
+/* Routes Grid & Cards */
+.routes-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 1.25rem;
+}
+
+.route-card {
+    padding: 1.25rem 1.5rem;
+    background-color: var(--card-bg);
+    border: 1px solid var(--border-color);
+    border-left: 5px solid var(--gold);
+    border-radius: 0 10px 10px 0;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.03);
+    transition: transform 0.3s ease;
+}
+
+.route-card:hover {
+    transform: translateX(4px);
+}
+
+.card-header {
+    display: flex;
+    align-items: center;
+    gap: 0.6rem;
+    margin-bottom: 0.65rem;
+}
+
+.card-header h3 {
+    color: var(--navy);
+    font-size: 1.1rem;
+}
+
+.route-card p {
+    font-size: 0.95rem;
+    line-height: 1.55;
+    color: var(--slate);
+    margin-bottom: 0.4rem;
+}
+
+.route-card p strong {
+    color: var(--text-main);
+}
+
+.no-results {
+    text-align: center;
+    font-style: italic;
+    color: var(--slate);
+    margin-top: 1rem;
+}
+
+@keyframes pulseRoute {
+    0%, 100% {
+        transform: scale(1);
+    }
+    50% {
+        transform: scale(1.25);
+    }
+}
+
+.status-dot {
+    display: inline-block;
+    width: 10px;
+    height: 10px;
+    border-radius: 50%;
+    background-color: #22c55e;
+    flex-shrink: 0;
+    animation: pulseRoute 1s infinite;
+}
+
+/* Map Iframe */
+.map-section iframe {
+    width: 100%;
+    height: 380px;
+    border: 1px solid var(--border-color);
+    border-radius: 8px;
+    display: block;
+}
+
+/* Accessibility: Reduced Motion[cite: 171] */
+@media (prefers-reduced-motion: reduce) {
+    .status-dot {
+        animation: none;
+    }
+
+    .route-card {
+        transition: none;
+    }
+}
+
+/* Paged Media (Print Stylesheet)[cite: 172, 174, 176] */
+@media print {
+    @page {
+        size: A4 portrait;
+        margin: 2cm;
+    }
+
+    header, nav, footer, search, iframe, button {
+        display: none;
+    }
+
+    body {
+        background: white;
+        color: black;
+        padding-top: 0;
+    }
+
+    .routes-section {
+        border: none;
+        box-shadow: none;
+        padding: 0;
+    }
+
+    .route-card {
+        break-inside: avoid;
+        background: white;
+        color: black;
+        border: 1px solid #999;
+        border-left: 5px solid #000;
+        box-shadow: none;
+    }
+
+    .card-header h3,
+    .route-card p,
+    .route-card p strong {
+        color: black;
+    }
+}

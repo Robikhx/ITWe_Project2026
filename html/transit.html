@@ -2,23 +2,45 @@
 <html lang="en">
 <head>
     <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0 ">
-    <title>Transit</title>
-    <link rel="stylesheet" href="/css/style.css">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Caracal railway connections, local bus timetables, and interactive city transit map.">
+    <meta name="keywords" content="Caracal, Gara Caracal, transit, train schedule, bus routes, Olt County">
+    <meta property="og:title" content="Getting Around Caracal — Transit &amp; Timetables">
+    <meta property="og:type" content="website">
+    <title>Transit &amp; Timetables — Caracal</title>
+
+    <link rel="icon" href="../images/caracal_logo.png" type="image/png">
+    <link rel="stylesheet" href="../css/style.css">
+    <link rel="stylesheet" href="../css/transit_style.css">
+    <link rel="prev" href="culture.html">
+    <link rel="next" href="facts.html">
+    <link rel="preconnect" href="https://www.openstreetmap.org">
+
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "TrainStation",
+        "name": "Gara Caracal",
+        "address": "Strada Gării 1, Caracal, Romania"
+    }
+    </script>
+    <script src="../js/transit.js" defer></script>
 </head>
 <body>
+    <a href="#main-content" class="sr-only">Skip to main content</a>
+
     <header>
         <div class="header-inner">
             <a href="index.html" class="logo">
-                <img src="images/caracal_logo.png" alt="Caracal Logo">
+                <img src="../images/caracal_logo.png" alt="Caracal Logo">
             </a>
-            <nav>
+            <nav aria-label="header-nav">
                 <ul>
                     <li><a href="index.html">Home</a></li>
                     <li><a href="wonders.html">Wonders</a></li>
                     <li><a href="history.html">History</a></li>
                     <li><a href="culture.html">Culture</a></li>
-                    <li><a href="transit.html">Transit</a></li>
+                    <li><a href="transit.html" class="active">Transit</a></li>
                     <li><a href="facts.html">Facts</a></li>
                     <li><a href="quiz.html">Quiz</a></li>
                 </ul>
@@ -26,5 +48,96 @@
         </div>
     </header>
 
+    <nav class="breadcrumb" aria-label="Breadcrumb">
+        <ol>
+            <li><a href="index.html">Home</a></li>
+            <li aria-current="page">Transit</li>
+        </ol>
+    </nav>
+
+    <main id="main-content" class="transit-container">
+        <div class="page-intro">
+            <h1>Getting Around Caracal</h1>
+            <h3>Rail Connections, Local Bus Lines &amp; Interactive City Map</h3>
+            <button type="button" id="printBtn" class="print-btn">Print Timetable Guide</button>
+        </div>
+
+        <section class="routes-section">
+            <h2>Active Transit Lines</h2>
+
+            <search class="route-search">
+                <label for="routeFilter">Filter routes or destinations:</label>
+                <input type="search" id="routeFilter" placeholder="e.g., Bucharest, Park, Bus, Castra Romula...">
+            </search>
+
+            <div class="routes-grid">
+                <article class="route-card" itemscope itemtype="https://schema.org/TrainStation">
+                    <div class="card-header">
+                        <span class="status-dot" aria-hidden="true"></span>
+                        <h3 itemprop="name">Gara Caracal — Main Rail Hub</h3>
+                    </div>
+                    <p><strong>Connections:</strong> Bucharest Nord (2h 15m), Craiova (50m), Piatra-Olt (35m)</p>
+                    <p><strong>Frequency:</strong> Hourly InterRegio &amp; Regio departures (05:00 – 22:30)</p>
+                    <p><strong>Station Address:</strong> <span itemprop="address">Strada Gării 1, Caracal</span></p>
+                </article>
+
+                <article class="route-card">
+                    <div class="card-header">
+                        <span class="status-dot" aria-hidden="true"></span>
+                        <h3>Local Bus Line 1 — Urban Loop</h3>
+                    </div>
+                    <p><strong>Route:</strong> Gara Caracal &harr; Piața Unirii &harr; Constantin Poroineanu Park</p>
+                    <p><strong>Frequency:</strong> Every 20 minutes (06:00 – 21:30)</p>
+                    <p><strong>Ticket Fare:</strong> 3 RON (payable via contactless card or kiosk)</p>
+                </article>
+
+                <article class="route-card">
+                    <div class="card-header">
+                        <span class="status-dot" aria-hidden="true"></span>
+                        <h3>County Minibus — Heritage Route</h3>
+                    </div>
+                    <p><strong>Route:</strong> Central Bus Terminal &harr; Reșca (Castra Romula Ruins)</p>
+                    <p><strong>Departures:</strong> 08:00, 12:00, 16:30 (Monday – Saturday)</p>
+                    <p><strong>Travel Time:</strong> 18 minutes via DN64</p>
+                </article>
+
+                <article class="route-card">
+                    <div class="card-header">
+                        <span class="status-dot" aria-hidden="true"></span>
+                        <h3>Regional Coach — Olt County Express</h3>
+                    </div>
+                    <p><strong>Route:</strong> Caracal Autogara &harr; Slatina County Capital</p>
+                    <p><strong>Frequency:</strong> Every 45 minutes (06:15 – 20:00)</p>
+                    <p><strong>Travel Time:</strong> 50 minutes direct</p>
+                </article>
+            </div>
+
+            <p id="noResultsMsg" class="no-results" hidden>No transit routes match your search.</p>
+        </section>
+
+        <section class="map-section">
+            <h2>Interactive City &amp; Station Map</h2>
+            <iframe 
+                src="https://www.openstreetmap.org/export/embed.html?bbox=24.3150%2C44.0950%2C24.3800%2C44.1300&amp;layer=mapnik&amp;marker=44.1125%2C24.3472" 
+                title="Map of Caracal showing the railway station and central avenues"
+                loading="lazy">
+                Interactive map is not supported by your browser.
+            </iframe>
+        </section>
+    </main>
+
+    <footer>
+        <nav aria-label="footer-nav">
+            <ul>
+                <li>
+                    <span class="copyright">Copyright protected. All rights reserved.</span>
+                </li>
+                <li>
+                    <time datetime="2026-11-19">Updated: November 19, 2026</time>
+                </li>
+            </ul>
+            <a href="https://github.com" target="_blank" rel="noopener noreferrer">View on GitHub</a>
+        </nav>
+    </footer>
 </body>
 </html>
