@@ -125,3 +125,53 @@
         padding: 1.25rem;
     }
 }
+
+/* Print layout for the history essay, archival image and timeline. */
+@media print {
+    .page-intro {
+        padding: 0 0 1rem 0;
+    }
+
+    .page-intro h1 {
+        color: #000000;
+        text-shadow: none;
+    }
+
+    .essay-container,
+    .feature,
+    .timeline-container,
+    .timeline-item {
+        background: #ffffff;
+        color: #000000;
+        box-shadow: none;
+        break-inside: avoid;
+    }
+
+    .essay-container {
+        max-width: none;
+        margin: 1rem 0;
+        padding: 0;
+        border: 0;
+        column-count: 2;
+        column-rule: 1px solid #bbbbbb;
+    }
+
+    .feature,
+    .timeline-container {
+        max-width: none;
+        margin: 1rem 0;
+        border: 1px solid #888888;
+    }
+
+    .timeline-item {
+        border: 1px solid #bbbbbb;
+        border-left: 4px solid #555555;
+    }
+
+    .timeline-container h2,
+    .timeline-container > dl dt,
+    .timeline-container > dl dd,
+    .feature figcaption {
+        color: #000000;
+    }
+}
