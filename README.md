@@ -30,8 +30,10 @@ The project is a static website. To view it locally, open `site/ITWe_Project/htm
 ## GitHub repository
 
 The full project, including the media files, is available on GitHub:
+https://github.com/Robikhx/ITWe_Project2026
 
-https://github.com/Robikhx/ITWe_Project
+The lightweight version is available at:
+https://github.com/Robikhx/ITWe_Project2026_lightweight
 
 ## Team members
 
