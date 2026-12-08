@@ -147,3 +147,80 @@
     outline: 3px solid var(--general-accent-color3);
     outline-offset: -3px;
 }
+
+/* Responsive home layout — phone defaults */
+.hero {
+    min-height: 42vh;
+    padding: 3.5rem 1rem 2rem;
+}
+.hero h1 {
+    font-size: clamp(1.8rem, 8vw, 2.5rem);
+    line-height: 1.15;
+    overflow-wrap: anywhere;
+}
+.hero .hero-subtitle {
+    font-size: 1rem;
+    line-height: 1.45;
+}
+.hero .badge {
+    top: 0.7rem;
+    right: 0.7rem;
+    font-size: 0.75rem;
+}
+.quick-facts {
+    flex-direction: column;
+    align-items: stretch;
+    padding: 0.65rem 0.8rem;
+}
+.quick-facts p {
+    flex-basis: auto;
+    margin: 0.3rem 0;
+    border-left: 0;
+    border-bottom: 1px solid gold;
+}
+.portal-grid {
+    grid-template-columns: minmax(0, 1fr);
+    grid-template-areas:
+        "wonders"
+        "history"
+        "culture"
+        "transit"
+        "facts"
+        "quiz";
+    gap: 1rem;
+    margin: 1.5rem auto;
+    padding: 0 0.8rem;
+}
+.portal-grid img {
+    width: min(34%, 125px);
+    max-width: 125px;
+}
+.portal-grid p {
+    font-size: 0.94rem;
+    overflow-wrap: anywhere;
+}
+
+@media only screen and (min-width: 576px) {
+    .hero { min-height: 46vh; }
+    .hero h1 { font-size: 2.7rem; }
+    .quick-facts { flex-direction: row; }
+    .quick-facts p { flex-basis: 220px; border-left: 2px solid gold; border-bottom: 0; }
+    .portal-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        grid-template-areas:
+            "wonders history"
+            "culture transit"
+            "facts quiz";
+        gap: 1.1rem;
+    }
+}
+@media only screen and (min-width: 768px) {
+    .portal-grid { gap: 1.35rem; padding: 0 1rem; }
+    .portal-grid img { width: 140px; }
+}
+@media only screen and (min-width: 992px) {
+    .hero { min-height: 50vh; }
+    .hero h1 { font-size: 3rem; }
+    .hero .hero-subtitle { font-size: 1.2rem; }
+    .portal-grid { gap: 1.5rem; }
+}

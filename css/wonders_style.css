@@ -197,3 +197,37 @@
 mark{
     background-color: var(--brand-accent);
 }
+/* Responsive wonders layout — phone defaults */
+.wonders-container { width: calc(100% - 1.5rem); padding: 0; margin: 1.25rem auto; }
+.wonders-card { padding: 1rem; margin-bottom: 1.25rem; border-radius: 14px 0 14px 0; }
+.wonders-card h2 { font-size: 1.35rem; line-height: 1.25; }
+.wonders-card figure,
+.wonders-card:nth-of-type(odd) figure,
+.wonders-card:nth-of-type(even) figure {
+    float: none;
+    width: 100%;
+    max-width: 100%;
+    margin: 0.25rem 0 1rem;
+}
+.wonders-card img { height: auto; max-height: 240px; aspect-ratio: 16 / 9; }
+.wonders-card p { text-align: left; overflow-wrap: anywhere; }
+.wonders-card.eighth-wonder .special-badge { top: 0.65rem; right: 0.65rem; font-size: 0.68rem; padding: 0.3rem 0.55rem; letter-spacing: 0.04em; }
+.wonders-card.eighth-wonder { padding-top: 3rem; }
+@media only screen and (min-width: 576px) {
+    .wonders-container { width: calc(100% - 2rem); }
+    .wonders-card { padding: 1.4rem; margin-bottom: 1.75rem; }
+    .wonders-card figure { max-width: 240px; }
+    .wonders-card:nth-of-type(odd) figure { float: left; width: 42%; margin: 0.2rem 1.25rem 0.8rem 0; }
+    .wonders-card:nth-of-type(even) figure { float: right; width: 42%; margin: 0.2rem 0 0.8rem 1.25rem; }
+    .wonders-card p { text-align: justify; }
+}
+@media only screen and (min-width: 768px) {
+    .wonders-card { padding: 1.75rem; }
+    .wonders-card h2 { font-size: 1.5rem; }
+}
+@media only screen and (min-width: 992px) {
+    .wonders-container { width: auto; }
+    .wonders-card { padding: 2rem; margin-bottom: 2.5rem; }
+    .wonders-card:nth-of-type(odd) figure { max-width: 260px; width: 100%; margin: 0.2rem 1.5rem 1rem 0; }
+    .wonders-card:nth-of-type(even) figure { max-width: 260px; width: 100%; margin: 0.2rem 0 1rem 1.5rem; }
+}

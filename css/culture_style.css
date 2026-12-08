@@ -1,4 +1,4 @@
-/* culture style */
+/* Culture page styles */
 
 :root {
     --navy: #1b365d;
@@ -15,7 +15,7 @@
     padding: 0 1rem;
 }
 
-/* video */
+/* YouTube video */
 .video-showcase {
     max-width: 900px;
     margin: 2.5rem auto;
@@ -34,16 +34,22 @@
     margin-bottom: 1rem;
 }
 
-.video-wrapper video {
+.video-wrapper {
     width: 100%;
     max-width: 750px;
-    display: block;
     aspect-ratio: 16 / 9;
-    border-radius: 8px;
-    overflow: hidden;
-    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.12);
     margin: 1rem auto;
-    object-fit: cover;
+    overflow: hidden;
+    border-radius: 8px;
+    background-color: #000;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.12);
+}
+
+.video-wrapper iframe {
+    display: block;
+    width: 100%;
+    height: 100%;
+    border: 0;
 }
 
 .video-showcase p.media-caption {
@@ -53,7 +59,7 @@
     font-size: 0.95rem;
 }
 
-/* audio section */
+/* Audio section */
 .audio-archive {
     max-width: 900px;
     margin: 3rem auto;
@@ -112,7 +118,7 @@
     color: var(--slate);
 }
 
-/* images section */
+/* Cultural institutions */
 .institutions-section {
     max-width: 1100px;
     margin: 3rem auto;
@@ -136,7 +142,7 @@
     background-color: var(--card-bg);
     border: 1px solid var(--border-color);
     border-radius: 10px;
-    overflow: hidden; 
+    overflow: hidden;
     box-shadow: 0 4px 10px rgba(0, 0, 0, 0.03);
     transition: transform 0.3s ease, box-shadow 0.3s ease;
 }
@@ -147,7 +153,7 @@
 }
 
 .card-image {
-    overflow: hidden; 
+    overflow: hidden;
     height: 200px;
     background-color: #000;
 }
@@ -163,7 +169,7 @@
 
 .institution-card:hover img {
     filter: grayscale(0%) brightness(1);
-    transform: scale(1.2); 
+    transform: scale(1.2);
 }
 
 .card-content {
@@ -184,7 +190,48 @@
 
 .institution-card p::before {
     content: "\2192";
-    margin-right:10px ;
+    margin-right: 10px;
     color: var(--gold);
     font-weight: bold;
+}
+
+/* Mobile adjustments */
+@media (max-width: 600px) {
+    .video-showcase,
+    .audio-archive {
+        padding: 1rem;
+    }
+
+    .culture-container {
+        padding: 0 0.75rem;
+    }
+
+    .institution-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .audio-grid {
+        grid-template-columns: 1fr;
+    }
+}
+
+/* Responsive culture layout — phone defaults */
+.culture-container { width: calc(100% - 1.5rem); padding: 0; margin: 1.25rem auto; }
+.video-showcase, .audio-archive { width: 100%; margin: 1.5rem auto; padding: 1rem; }
+.video-wrapper { width: 100%; }
+.audio-grid, .institution-grid { grid-template-columns: minmax(0, 1fr); }
+.institutions-section { width: 100%; margin: 2rem auto; padding: 0; }
+.card-image { height: clamp(160px, 48vw, 200px); }
+@media only screen and (min-width: 576px) {
+    .culture-container { width: calc(100% - 2rem); }
+    .audio-grid, .institution-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    .institutions-section { width: calc(100% - 2rem); }
+}
+@media only screen and (min-width: 768px) {
+    .audio-grid, .institution-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    .video-showcase, .audio-archive { padding: 1.5rem; }
+}
+@media only screen and (min-width: 992px) {
+    .culture-container, .institutions-section { width: auto; }
+    .audio-grid, .institution-grid { grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); }
 }

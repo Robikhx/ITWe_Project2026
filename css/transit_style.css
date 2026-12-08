@@ -223,3 +223,27 @@ body {
         color: black;
     }
 }
+/* Responsive transit layout — phone defaults */
+.transit-container { width: calc(100% - 1.5rem); padding: 0; margin: 1.25rem auto 2rem; }
+.routes-section, .map-section { width: 100%; margin: 1.25rem auto; padding: 1rem; }
+.route-search { align-items: stretch; padding: 0.8rem; }
+.route-search label { width: 100%; }
+.route-search input { flex: 1 1 100%; min-width: 0; width: 100%; }
+.routes-grid { grid-template-columns: minmax(0, 1fr); }
+.route-card { min-width: 0; padding: 1rem; overflow-wrap: anywhere; }
+.map-section iframe { width: 100%; height: clamp(240px, 65vw, 380px); }
+@media only screen and (min-width: 576px) {
+    .transit-container { width: calc(100% - 2rem); }
+    .routes-section, .map-section { padding: 1.25rem; }
+    .route-search { align-items: center; }
+    .route-search label { width: auto; }
+    .route-search input { flex: 1 1 250px; }
+    .routes-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+@media only screen and (min-width: 768px) {
+    .routes-section, .map-section { padding: 1.5rem; }
+    .routes-grid { grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); }
+}
+@media only screen and (min-width: 992px) {
+    .transit-container { width: auto; }
+}

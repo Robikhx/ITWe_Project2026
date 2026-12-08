@@ -201,3 +201,26 @@ meter {
         break-inside: avoid;
     }
 }
+
+/* Responsive facts layout — phone defaults */
+.data-section, .dashboard, .graphics { width: calc(100% - 1.5rem); max-width: 800px; }
+.data-section, .dashboard { padding: 1rem; }
+.data-section { overflow-x: auto; }
+.data-section table { min-width: 560px; }
+.data-section th, .data-section td { padding: 0.45rem 0.55rem; }
+.graphics { gap: 1rem; }
+.graphics-card { flex: 1 1 100%; min-width: 0; padding: 1rem; }
+.graphics-card canvas, canvas { display: block; max-width: 100%; height: auto; }
+.city-seal { max-width: 100%; height: auto; }
+@media only screen and (min-width: 576px) {
+    .data-section, .dashboard, .graphics { width: calc(100% - 2rem); }
+    .graphics-card { flex: 1 1 280px; }
+}
+@media only screen and (min-width: 768px) {
+    .data-section, .dashboard { padding: 1.5rem; }
+    .graphics { gap: 1.5rem; }
+}
+@media only screen and (min-width: 992px) {
+    .data-section, .dashboard, .graphics { width: auto; }
+    .graphics-card { flex: 1 1 340px; }
+}

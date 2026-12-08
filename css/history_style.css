@@ -175,3 +175,21 @@
         color: #000000;
     }
 }
+
+/* Responsive history layout — phone defaults */
+.essay-container { width: calc(100% - 1.5rem); margin: 1.25rem auto; padding: 1.1rem; column-count: 1; column-rule: none; overflow-wrap: anywhere; }
+.feature, .timeline-container { width: calc(100% - 1.5rem); margin: 1.5rem auto; }
+.timeline-item { padding: 1rem; overflow-wrap: anywhere; }
+.timeline-container > dl dt time { display: inline-block; }
+@media only screen and (min-width: 576px) {
+    .essay-container, .feature, .timeline-container { width: calc(100% - 2rem); }
+    .essay-container { padding: 1.5rem; column-count: 2; column-gap: 1.5em; }
+}
+@media only screen and (min-width: 768px) {
+    .essay-container { column-count: 2; column-gap: 2em; }
+    .timeline-item { padding: 1.25rem 1.5rem; }
+}
+@media only screen and (min-width: 992px) {
+    .essay-container, .feature, .timeline-container { width: auto; }
+    .essay-container { padding: 2rem; column-count: 3; column-gap: 2.5em; column-rule: 2px dashed var(--history-gold); }
+}

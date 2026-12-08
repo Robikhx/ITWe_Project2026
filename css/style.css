@@ -193,3 +193,211 @@ footer a {
         color: #000000;
     }
 }
+
+/* ==========================================================
+   Responsive layout — mobile first
+   Phone defaults, then tablet (576px / 768px) and desktop.
+   ========================================================== */
+html {
+    width: 100%;
+    overflow-x: hidden;
+    -webkit-text-size-adjust: 100%;
+}
+
+body {
+    min-width: 320px;
+    width: 100%;
+    overflow-x: hidden;
+    padding-top: 142px;
+}
+
+img, video, iframe, canvas, svg {
+    max-width: 100%;
+}
+
+.header-inner {
+    width: 100%;
+    padding: 0.45rem 0.65rem 0.55rem;
+    flex-direction: column;
+    gap: 0.45rem;
+}
+
+.header-inner img {
+    height: 38px;
+    max-width: 70vw;
+}
+
+header nav {
+    width: 100%;
+}
+
+header nav ul {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 0.3rem;
+    width: 100%;
+}
+
+header nav li {
+    min-width: 0;
+}
+
+header nav li a {
+    display: block;
+    width: 100%;
+    padding: 0.35rem 0.1rem;
+    border-width: 1px;
+    border-radius: 14px;
+    font-size: clamp(0.68rem, 2.8vw, 0.8rem);
+    line-height: 1.2;
+    text-align: center;
+    white-space: nowrap;
+}
+
+.page-intro {
+    margin-top: 0.5rem;
+    padding: 0.75rem 1rem;
+}
+
+.page-intro h1 {
+    font-size: clamp(1.65rem, 7vw, 2.2rem);
+    line-height: 1.15;
+    overflow-wrap: anywhere;
+}
+
+.page-intro h3 {
+    font-size: 1rem;
+    line-height: 1.4;
+}
+
+.breadcrumb {
+    padding: 0 0.85rem;
+    font-size: 0.85rem;
+}
+
+.breadcrumb ol {
+    row-gap: 0.35rem;
+}
+
+footer {
+    padding: 1.1rem 1rem;
+}
+
+footer nav ul {
+    justify-content: center;
+    gap: 0.75rem 1rem;
+}
+
+footer nav li,
+footer p {
+    min-width: 0;
+    overflow-wrap: anywhere;
+}
+
+@media only screen and (min-width: 576px) {
+    body {
+        padding-top: 135px;
+    }
+
+    .header-inner {
+        padding: 0.5rem 1rem;
+    }
+
+    .header-inner img {
+        height: 44px;
+    }
+
+    header nav ul {
+        grid-template-columns: repeat(4, minmax(0, 1fr));
+        gap: 0.45rem;
+    }
+
+    header nav li a {
+        padding: 0.45rem 0.35rem;
+        font-size: 0.85rem;
+    }
+
+    .page-intro {
+        padding: 1rem 1.5rem;
+    }
+}
+
+@media only screen and (min-width: 768px) {
+    body {
+        padding-top: 132px;
+    }
+
+    .header-inner {
+        flex-direction: row;
+        align-items: center;
+        gap: 1rem;
+        padding: 0.5rem 1rem;
+    }
+
+    .header-inner img {
+        height: 44px;
+    }
+
+    header nav {
+        flex: 1;
+        min-width: 0;
+    }
+
+    header nav ul {
+        display: flex;
+        justify-content: flex-end;
+        flex-wrap: wrap;
+        gap: 0.35rem;
+    }
+
+    header nav li a {
+        padding: 0.4rem 0.55rem;
+        font-size: 0.8rem;
+    }
+
+    .page-intro h1 {
+        font-size: 2.3rem;
+    }
+}
+
+@media only screen and (min-width: 992px) {
+    body {
+        padding-top: 75px;
+    }
+
+    .header-inner {
+        padding: 0.5rem 2rem;
+    }
+
+    .header-inner img {
+        height: 48px;
+    }
+
+    header nav {
+        flex: initial;
+    }
+
+    header nav ul {
+        flex-wrap: nowrap;
+        gap: 0.5rem;
+    }
+
+    header nav li a {
+        padding: 0.5rem 1rem;
+        border-width: 2px;
+        font-size: 1rem;
+    }
+
+    .page-intro {
+        padding: 1em 5em;
+    }
+
+    .page-intro h1 {
+        font-size: 2.5rem;
+    }
+
+    .breadcrumb {
+        padding: 0 1.5rem;
+        font-size: 1rem;
+    }
+}

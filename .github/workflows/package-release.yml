@@ -1,0 +1,38 @@
+name: Package project and publish release
+
+on:
+  push:
+    branches:
+      - main
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  package-and-release:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+
+      - name: Create downloadable project ZIP
+        run: |
+          zip -r ITWe_Project2026.zip . \
+            -x ".git/*" \
+               "ITWe_Project2026.zip"
+
+      - name: Publish a release for this update
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          TAG="build-${GITHUB_RUN_ID}"
+          SHORT_SHA="${GITHUB_SHA::7}"
+
+          gh release create "$TAG" "ITWe_Project2026.zip" \
+            --repo "$GITHUB_REPOSITORY" \
+            --target "$GITHUB_SHA" \
+            --title "Project build ${GITHUB_RUN_NUMBER} (${SHORT_SHA})" \
+            --notes "Automatically packaged from commit ${GITHUB_SHA} on the main branch." \
+            --latest
